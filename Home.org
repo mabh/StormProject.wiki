@@ -1,5 +1,7 @@
 * Welcome to the StormProject wiki!
 
+This project uses [[https://storm.apache.org/][Apache Storm]] to process a stream of XML documents. Processing includes recognition, transformation and persistence of document.
+
 These are the main components of the system:
 1. Nirvana Spout which reads from a nirvana queue and feeds data into topology
 2. A series of bolts which process the data
