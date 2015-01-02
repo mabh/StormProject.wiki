@@ -1,0 +1,6 @@
+* Welcome to the StormProject wiki!
+
+These are the main components of the system:
+1. Nirvana Spout which reads from a nirvana queue and feeds data into topology
+2. A series of bolts which process the data
+3. MongoDB persistor which persists correct entity data into MongoDB
